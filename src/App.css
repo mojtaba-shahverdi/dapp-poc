@@ -1,0 +1,59 @@
+.App {
+  text-align: center;
+  background-color: #f2f5f5;
+}
+
+#root
+  > div
+  > div
+  > div
+  > div
+  > div.MuiBox-root.css-11cbbfk
+  > div
+  > div
+  > div.MuiBox-root.css-1kxh9k7
+  > div.MuiBox-root.css-yvzasn
+  > div.iekbcc0.ju367va.ju367v1s
+  > button {
+  position: relative;
+  color: white;
+  cursor: pointer;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-weight: 600;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  font-size: 24px;
+  line-height: 6px;
+  width: 324px;
+  height: 45px;
+  border-radius: 6px;
+  background-color: #00dbe3;
+}
+
+#root
+  > div
+  > div
+  > div
+  > div
+  > div.MuiBox-root.css-11cbbfk
+  > div
+  > div
+  > div.MuiBox-root.css-1kxh9k7
+  > div.MuiBox-root.css-yvzasn
+  > div
+  > button
+  > div.iekbcc0.ju367v8b.ju367v6k.ju367v77.ju367v7q.ju367v9.ju367v6 {
+  font-size: 1rem;
+}
